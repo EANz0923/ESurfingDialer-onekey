@@ -1,0 +1,8 @@
+# 用户本地配置（含账号密码），不要提交
+config.txt
+
+# Java 运行环境（体积大，按 README 下载后放入 jre/ 目录）
+jre/
+
+# 运行时数据
+target/
